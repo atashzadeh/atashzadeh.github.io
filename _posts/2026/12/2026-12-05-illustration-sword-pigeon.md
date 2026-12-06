@@ -8,9 +8,7 @@ tags:
 
 ---
 
-...And for our second post!
-
-This is a commission from a friend, intended for his wife's birthday. He asked for a pigeon with a sword, and as I dug deeper he spoke about how he and his wife remarked that pigeons look a little like they're carrying samurai swords. 
+This is a commission from a friend, intended for his wife's birthday this past November. He asked for a pigeon with a sword, and as I dug deeper he spoke about how he and his wife remarked that pigeons look a little like they're carrying samurai swords. 
 
 ![pigeon](/assets/images/2026/12/05/pigeon.png)
 

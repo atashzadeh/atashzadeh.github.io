@@ -7,7 +7,7 @@
         {% endfor %}
     </nav>
     <div class="recent-works-grid">
-    {% assign max_tiles = 30 %}
+    {% assign max_tiles = 35 %}
     {% assign shown_count = 0 %}
     {% for post in site.posts %}
         {% if shown_count >= max_tiles %}{% break %}{% endif %}
