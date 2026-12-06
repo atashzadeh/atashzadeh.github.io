@@ -10,8 +10,6 @@ layout: compress
 
     {{ content }}
 
-    {% include post-list.html posts=site.posts %}
-
     <small>
 
         {% for tag in site.tags %}
@@ -23,6 +21,8 @@ layout: compress
             }}</a>
         {% endfor %}
     </small>
+
+    {% include post-list.html posts=site.posts %}
 
 </main>
 
