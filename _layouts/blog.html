@@ -12,13 +12,13 @@ layout: compress
 
     <small>
 
-        {% for tag in site.tags %}
+        {% assign sorted_tags = site.tags | sort %}
+        {% for tag in sorted_tags %}   
 
         {% assign tag_slug = tag | first %}
         {% assign no_of_posts = tag | last | size %}
 
-        <a href="{{ 'tagged/' | relative_url }}{{ tag_slug }}" title="See all posts by {{ tag_slug }} tag">#{{ tag_slug
-            }}</a>
+        <a href="{{ 'tagged/' | relative_url }}{{ tag_slug }}" title="See all posts by {{ tag_slug }} tag">#{{ tag_slug}}</a>
         {% endfor %}
     </small>
 

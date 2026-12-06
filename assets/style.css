@@ -267,11 +267,7 @@ i time {
    ============================================================================= */
 
 .recent-works-filters {
-    display: flex;
-    flex-wrap: wrap;
-    justify-content: center;
-    gap: var(--spacing-sm) var(--spacing-md);
-    margin-bottom: var(--spacing-lg); /* matches header's margin-bottom */
+    margin-bottom: var(--spacing-md);
 }
 
 .filter-btn {
@@ -286,19 +282,16 @@ i time {
     transition: all var(--transition-fast) ease;
 }
 
-.filter-btn::before {
-    content: "#";
-}
-
-.filter-btn:hover,
-.filter-btn.is-active {
+.filter-btn:hover {
     background-color: var(--main-color);
     color: var(--hover-color);
 }
 
 .filter-btn.is-active {
-    text-decoration: underline;
+    font-weight: 700;
+    color: var(--hover-color);
 }
+
 .recent-works {
     margin-bottom: var(--spacing-md);
 }
