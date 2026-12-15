@@ -4,9 +4,12 @@ title: portfolio
 description: portfolio
 permalink: /portfolio
 portfolio_images:
-  - post: 2026-07-09-character-design-sonatine-addendum
-    image: sonatine_outfit_ref.png
-    caption: "character design: sonatine, digital media 2026"
+  - post: 2026-12-15-character-design-nocturne-de-la-fontaine
+    image: nocturne_ref_01.png
+    caption: "character design: nocturne de la fontaine (page 1), digital media 2026"
+  - post: 2026-12-15-character-design-nocturne-de-la-fontaine
+    image: nocturne_ref_02.png
+    caption: "character design: nocturne de la fontaine (page 2), digital media 2026"
   - post: 2026-06-12-illustration-sonatine-blood
     image: sonatine_blood.png
     caption: "illustration: sonatine blood, digital media 2026"
