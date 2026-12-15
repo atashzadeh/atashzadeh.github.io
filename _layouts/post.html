@@ -15,6 +15,22 @@ layout: compress
 
     {{ page.content }}
 
+    <!-- adds lightbox to images -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/glightbox/dist/css/glightbox.min.css">
+    <script src="https://cdn.jsdelivr.net/npm/glightbox/dist/js/glightbox.min.js" defer></script>
+    <script>
+      document.addEventListener('DOMContentLoaded', () => {
+        document.querySelectorAll('img').forEach(img => {
+          if (img.closest('a')) return; /* skip images that are already links */
+          const link = document.createElement('a');
+          link.href = img.src;
+          link.className = 'glightbox';
+          img.replaceWith(link);
+          link.append(img);
+        });
+        GLightbox({ selector: '.glightbox' });
+      });
+    </script>
 
 
 </main>

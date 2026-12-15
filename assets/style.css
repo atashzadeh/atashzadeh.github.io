@@ -84,12 +84,16 @@
    BASE STYLES
    ============================================================================= */
 
+html { display: flex; justify-content: center; }
+
 body {
     font-family: var(--font-secondary);
     font-size: var(--font-scale);
-    margin: auto;
+    margin: 0;
     padding: var(--spacing-md);
     max-width: var(--width);
+    width: 100%;
+    min-width: 0;
     text-align: left;
     background-color: var(--background-color);
     word-wrap: break-word;
