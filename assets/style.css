@@ -152,6 +152,13 @@ a:visited {
     font-size: 1.5em;
 }
 
+a.glightbox {
+  text-decoration: none;
+  border-bottom: none;
+  background: none;
+  box-shadow: none;
+}
+
 /* =============================================================================
    LAYOUT COMPONENTS
    ============================================================================= */
